@@ -1,0 +1,632 @@
+[
+  {
+    "name": "Thiruvananthapuram",
+    "lat": 8.3873536,
+    "lng": 77.0477886
+  },
+  {
+    "name": "Chacka",
+    "lat": 8.4949248,
+    "lng": 76.9212417
+  },
+  {
+    "name": "Vizhinjam",
+    "lat": 8.3818216,
+    "lng": 76.9916058
+  },
+  {
+    "name": "Parassala",
+    "lat": 8.3428993,
+    "lng": 77.1547766
+  },
+  {
+    "name": "Neyyattinkara",
+    "lat": 8.385843,
+    "lng": 77.0650429
+  },
+  {
+    "name": "Kattakada",
+    "lat": 8.5072457,
+    "lng": 77.0829921
+  },
+  {
+    "name": "Nedumangad",
+    "lat": 8.6970387,
+    "lng": 77.0424541
+  },
+  {
+    "name": "Attingal",
+    "lat": 8.6985965,
+    "lng": 76.8134401
+  },
+  {
+    "name": "Varkala",
+    "lat": 8.7340434,
+    "lng": 76.7252855
+  },
+  {
+    "name": "Poovar",
+    "lat": 8.3187448,
+    "lng": 77.0706518
+  },
+  {
+    "name": "Vithura",
+    "lat": 8.67,
+    "lng": 77.085
+  },
+  {
+    "name": "Venjaramoodu",
+    "lat": 8.6780953,
+    "lng": 76.9094851
+  },
+  {
+    "name": "Kallambalam",
+    "lat": 8.7629298,
+    "lng": 76.7919242
+  },
+  {
+    "name": "Kazhakoottam",
+    "lat": 8.556815,
+    "lng": 76.8727534
+  },
+  {
+    "name": "Kadappakada",
+    "lat": 8.891903,
+    "lng": 76.6020893
+  },
+  {
+    "name": "Chamakada",
+    "lat": 10.8505,
+    "lng": 76.2711
+  },
+  {
+    "name": "Paravoor",
+    "lat": 12.126429,
+    "lng": 75.337317
+  },
+  {
+    "name": "Kundara",
+    "lat": 8.9602036,
+    "lng": 76.6782297
+  },
+  {
+    "name": "Punaloor",
+    "lat": 9.0263676,
+    "lng": 76.9300561
+  },
+  {
+    "name": "Kadakkal",
+    "lat": 8.827868,
+    "lng": 76.9165107
+  },
+  {
+    "name": "Sasthamkotta",
+    "lat": 9.0314647,
+    "lng": 76.6009828
+  },
+  {
+    "name": "Karunagappally",
+    "lat": 9.0341924,
+    "lng": 76.5367765
+  },
+  {
+    "name": "Kottarakkara",
+    "lat": 8.98691,
+    "lng": 76.7664145
+  },
+  {
+    "name": "Pathanapuram",
+    "lat": 9.0926952,
+    "lng": 76.8562962
+  },
+  {
+    "name": "Chavara",
+    "lat": 8.9753627,
+    "lng": 76.5350494
+  },
+  {
+    "name": "Kottayam",
+    "lat": 9.7387835,
+    "lng": 76.5479668
+  },
+  {
+    "name": "Kanjirapallly",
+    "lat": 10.8505,
+    "lng": 76.2711
+  },
+  {
+    "name": "Pala",
+    "lat": 9.7130742,
+    "lng": 76.6831302
+  },
+  {
+    "name": "Kaduthuruthy",
+    "lat": 9.7655057,
+    "lng": 76.4922324
+  },
+  {
+    "name": "Pampady",
+    "lat": 9.5656334,
+    "lng": 76.6443645
+  },
+  {
+    "name": "Changanaserry",
+    "lat": 10.8505,
+    "lng": 76.2711
+  },
+  {
+    "name": "Erattupetta",
+    "lat": 9.6879884,
+    "lng": 76.7797651
+  },
+  {
+    "name": "Vaikkom",
+    "lat": 9.7497841,
+    "lng": 76.3926003
+  },
+  {
+    "name": "Pathanamthitta",
+    "lat": 9.2780841,
+    "lng": 76.9737443
+  },
+  {
+    "name": "Thiruvalla",
+    "lat": 9.3867448,
+    "lng": 76.5762652
+  },
+  {
+    "name": "Adoor",
+    "lat": 9.1581862,
+    "lng": 76.7732614
+  },
+  {
+    "name": "Ranni",
+    "lat": 9.3852605,
+    "lng": 76.7848789
+  },
+  {
+    "name": "Seethathode",
+    "lat": 9.3228658,
+    "lng": 76.967623
+  },
+  {
+    "name": "Konni",
+    "lat": 9.2266942,
+    "lng": 76.8499466
+  },
+  {
+    "name": "Alappuzha",
+    "lat": 9.5003416,
+    "lng": 76.4123364
+  },
+  {
+    "name": "Kayamkulam",
+    "lat": 9.1723603,
+    "lng": 76.500061
+  },
+  {
+    "name": "Mavelikkara",
+    "lat": 9.2504893,
+    "lng": 76.5402433
+  },
+  {
+    "name": "Haripad",
+    "lat": 9.2777001,
+    "lng": 76.4631904
+  },
+  {
+    "name": "Chengannur",
+    "lat": 9.3182808,
+    "lng": 76.6085318
+  },
+  {
+    "name": "Cherthala",
+    "lat": 9.6912036,
+    "lng": 76.3257168
+  },
+  {
+    "name": "Thakazhi",
+    "lat": 9.3707291,
+    "lng": 76.4091501
+  },
+  {
+    "name": "Aroor",
+    "lat": 9.8783108,
+    "lng": 76.3038826
+  },
+  {
+    "name": "Ernakulam Club Road",
+    "lat": 10.0267207,
+    "lng": 76.3159815
+  },
+  {
+    "name": "Mattancherry",
+    "lat": 9.9589134,
+    "lng": 76.2588346
+  },
+  {
+    "name": "Thrikkakara",
+    "lat": 9.9882518,
+    "lng": 76.3144876
+  },
+  {
+    "name": "Thrippunithura",
+    "lat": 9.9440256,
+    "lng": 76.3489858
+  },
+  {
+    "name": "Piravam",
+    "lat": 9.8290255,
+    "lng": 76.4555856
+  },
+  {
+    "name": "Angamali",
+    "lat": 10.1837793,
+    "lng": 76.3780765
+  },
+  {
+    "name": "North Paravoor",
+    "lat": 9.4528718,
+    "lng": 76.345051
+  },
+  {
+    "name": "Aluva",
+    "lat": 10.1077682,
+    "lng": 76.3568532
+  },
+  {
+    "name": "Koothattukulam",
+    "lat": 9.8615955,
+    "lng": 76.5956881
+  },
+  {
+    "name": "Muvattupuzha",
+    "lat": 9.9831493,
+    "lng": 76.5781613
+  },
+  {
+    "name": "Kalloorkad",
+    "lat": 9.9656317,
+    "lng": 76.6709797
+  },
+  {
+    "name": "Perumbavoor",
+    "lat": 10.1147548,
+    "lng": 76.4778152
+  },
+  {
+    "name": "Pattimattom",
+    "lat": 10.0250461,
+    "lng": 76.4496282
+  },
+  {
+    "name": "Eloor",
+    "lat": 10.0669964,
+    "lng": 76.2989276
+  },
+  {
+    "name": "Kothamangalam",
+    "lat": 10.1332804,
+    "lng": 76.7361221
+  },
+  {
+    "name": "Mulanthuruthy",
+    "lat": 9.9008567,
+    "lng": 76.3888568
+  },
+  {
+    "name": "Vypin",
+    "lat": 10.078103,
+    "lng": 76.2059731
+  },
+  {
+    "name": "Idukki",
+    "lat": 10.0257962,
+    "lng": 77.0266973
+  },
+  {
+    "name": "Kattapana",
+    "lat": 9.6797292,
+    "lng": 77.1065539
+  },
+  {
+    "name": "Munnar",
+    "lat": 10.0884779,
+    "lng": 77.0556218
+  },
+  {
+    "name": "Thodupuzha",
+    "lat": 9.8976798,
+    "lng": 76.7134225
+  },
+  {
+    "name": "Peerumede",
+    "lat": 10.8505,
+    "lng": 76.2711
+  },
+  {
+    "name": "Moolamattom",
+    "lat": 9.7910035,
+    "lng": 76.8537047
+  },
+  {
+    "name": "Adimali",
+    "lat": 10.012924,
+    "lng": 76.9689224
+  },
+  {
+    "name": "Nedumkandam",
+    "lat": 9.8412988,
+    "lng": 77.1530497
+  },
+  {
+    "name": "Thrissur",
+    "lat": 10.5270099,
+    "lng": 76.214621
+  },
+  {
+    "name": "Chalakkudy",
+    "lat": 10.3315317,
+    "lng": 76.5488885
+  },
+  {
+    "name": "Irinjalakkuda",
+    "lat": 10.3815259,
+    "lng": 76.1748018
+  },
+  {
+    "name": "Mala",
+    "lat": 10.2403046,
+    "lng": 76.2628733
+  },
+  {
+    "name": "Kodungalloor",
+    "lat": 10.2269615,
+    "lng": 76.1984049
+  },
+  {
+    "name": "Kunnamkulam",
+    "lat": 10.6548692,
+    "lng": 76.0958782
+  },
+  {
+    "name": "Wadakkanchery",
+    "lat": 10.6027705,
+    "lng": 76.2025814
+  },
+  {
+    "name": "Puthukkad",
+    "lat": 10.4211864,
+    "lng": 76.2703426
+  },
+  {
+    "name": "Nattika",
+    "lat": 10.423707,
+    "lng": 76.0967695
+  },
+  {
+    "name": "Guruvayoor",
+    "lat": 10.5925345,
+    "lng": 76.0339271
+  },
+  {
+    "name": "Palakkad",
+    "lat": 10.7873692,
+    "lng": 76.4742172
+  },
+  {
+    "name": "Kanjikode",
+    "lat": 10.8002813,
+    "lng": 76.7547737
+  },
+  {
+    "name": "Mannarkkad",
+    "lat": 10.9928999,
+    "lng": 76.45686
+  },
+  {
+    "name": "Chittur",
+    "lat": 10.7018888,
+    "lng": 76.7372334
+  },
+  {
+    "name": "Alathur",
+    "lat": 10.6458971,
+    "lng": 76.5436079
+  },
+  {
+    "name": "Shornur",
+    "lat": 10.5014409,
+    "lng": 76.2120783
+  },
+  {
+    "name": "Kollamkode",
+    "lat": 10.530504,
+    "lng": 76.2246059
+  },
+  {
+    "name": "Kongad",
+    "lat": 10.8547658,
+    "lng": 76.522063
+  },
+  {
+    "name": "Pattambi",
+    "lat": 10.8048616,
+    "lng": 76.1780161
+  },
+  {
+    "name": "Vadakkancheri",
+    "lat": 12.0141471,
+    "lng": 75.3907956
+  },
+  {
+    "name": "Malappuram",
+    "lat": 11.1068448,
+    "lng": 76.1099551
+  },
+  {
+    "name": "Perinthalmanna",
+    "lat": 10.990946,
+    "lng": 76.2299237
+  },
+  {
+    "name": "Manjeri",
+    "lat": 11.1202289,
+    "lng": 76.1198109
+  },
+  {
+    "name": "Nilambur",
+    "lat": 11.2865083,
+    "lng": 76.2407387
+  },
+  {
+    "name": "Tirur",
+    "lat": 10.9166828,
+    "lng": 75.923986
+  },
+  {
+    "name": "Ponnani",
+    "lat": 10.7800691,
+    "lng": 75.9189338
+  },
+  {
+    "name": "Kondotty",
+    "lat": 11.1457203,
+    "lng": 75.9643753
+  },
+  {
+    "name": "Thiruvali",
+    "lat": 11.2022302,
+    "lng": 76.1901551
+  },
+  {
+    "name": "Meenchanda",
+    "lat": 11.2136856,
+    "lng": 75.7994045
+  },
+  {
+    "name": "Kozhikode Beach",
+    "lat": 11.2762237,
+    "lng": 75.762577
+  },
+  {
+    "name": "Vellimadukunnu",
+    "lat": 11.2936675,
+    "lng": 75.8257398
+  },
+  {
+    "name": "Perambra",
+    "lat": 11.559725,
+    "lng": 75.7581231
+  },
+  {
+    "name": "Nadapuram",
+    "lat": 11.6851867,
+    "lng": 75.654366
+  },
+  {
+    "name": "Vadakara",
+    "lat": 11.593818,
+    "lng": 75.5872715
+  },
+  {
+    "name": "Mukkom",
+    "lat": 8.822364,
+    "lng": 76.6462584
+  },
+  {
+    "name": "Narikuni",
+    "lat": 11.421803,
+    "lng": 75.8323255
+  },
+  {
+    "name": "Koilandy",
+    "lat": 11.4183481,
+    "lng": 75.7014113
+  },
+  {
+    "name": "Kalpetta",
+    "lat": 11.610278,
+    "lng": 76.08281
+  },
+  {
+    "name": "Sultan Bathery",
+    "lat": 11.6631885,
+    "lng": 76.259553
+  },
+  {
+    "name": "Mananthavady",
+    "lat": 11.8298756,
+    "lng": 75.9418934
+  },
+  {
+    "name": "Iritty",
+    "lat": 11.9773119,
+    "lng": 75.7231637
+  },
+  {
+    "name": "Mattannur",
+    "lat": 11.9307557,
+    "lng": 75.5712639
+  },
+  {
+    "name": "Koothuparambu",
+    "lat": 10.9066579,
+    "lng": 75.9337184
+  },
+  {
+    "name": "Thalasserry",
+    "lat": 11.7607698,
+    "lng": 75.4821798
+  },
+  {
+    "name": "Thaliparambu",
+    "lat": 12.0309939,
+    "lng": 75.3567793
+  },
+  {
+    "name": "Peravoor",
+    "lat": 11.901352,
+    "lng": 75.7314409
+  },
+  {
+    "name": "Payyannur",
+    "lat": 12.1511877,
+    "lng": 75.256029
+  },
+  {
+    "name": "Peringom",
+    "lat": 12.2099743,
+    "lng": 75.3272071
+  },
+  {
+    "name": "Panoor",
+    "lat": 11.7248921,
+    "lng": 75.5885598
+  },
+  {
+    "name": "Kasaragod",
+    "lat": 12.4221964,
+    "lng": 75.1904446
+  },
+  {
+    "name": "Kanhangad",
+    "lat": 12.3135605,
+    "lng": 75.092463
+  },
+  {
+    "name": "Uppala",
+    "lat": 12.6852137,
+    "lng": 74.9056163
+  },
+  {
+    "name": "Nileshwaram",
+    "lat": 12.250817,
+    "lng": 75.1281569
+  },
+  {
+    "name": "Kuttikol",
+    "lat": 12.4765204,
+    "lng": 75.20987
+  }
+]

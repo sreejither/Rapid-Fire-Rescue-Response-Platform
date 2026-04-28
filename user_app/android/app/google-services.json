@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750161343278",
+    "project_id": "fire-incident-localization",
+    "storage_bucket": "fire-incident-localization.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750161343278:android:fa17d39259cd617bc440bf",
+        "android_client_info": {
+          "package_name": "com.example.user_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb4HegE7lfeACpn_JO1BmRigmJJsgykho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
